@@ -1,0 +1,36 @@
+﻿<Window x:Class="LolWPF_V4.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:LolWPF_V4"
+        mc:Ignorable="d"
+        Title="LOLHősök" Height="450" Width="800" Loaded="Window_Loaded">
+    <Grid>
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="3*"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Orientation="Horizontal" Height="60" HorizontalAlignment="Center">
+
+            <ComboBox x:Name="cmbValasztas" Margin="5" Padding="40" SelectionChanged="cmbValasztas_SelectionChanged">
+                <ComboBoxItem Content="Name"/>
+                <ComboBoxItem Content="Title"/>
+                <ComboBoxItem Content="Category"/>
+                <ComboBoxItem Content="Tag"/>
+                <ComboBoxItem Content="HP"/>
+                <ComboBoxItem Content="AttackDamage"/>
+                <ComboBoxItem Content="AttackDamagePerLevel"/>
+            </ComboBox>
+            <Button x:Name="btnReset" Content="Reset" Click="btnBetoltes_Click"  Margin="5"/>
+            <Button x:Name="btnMentes" Content="Mentés" Click="btnMentes_Click" Margin="5"/>
+
+        </StackPanel>
+        
+        
+        <DataGrid x:Name="dgrHosok" Grid.Row="1" />
+
+    </Grid>
+</Window>

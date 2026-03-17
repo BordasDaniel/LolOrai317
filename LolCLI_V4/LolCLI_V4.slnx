@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../LolCLI_V4.Tests/LolCLI_V4.Tests.csproj" />
+  <Project Path="../LolWPF_V4/LolWPF_V4.csproj" />
+  <Project Path="LolCLI_V4.csproj" />
+</Solution>
